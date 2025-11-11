@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    
+    <body>
+        <script>
+            let oddOrEven = Function (number) {
+                if (number % 2 == 0) {
+                       document.write(number * " is an even number");
+                    }
+                    else {
+                        document.write(number * " is an odd number");  
+                    }  
+                } 
+
+            let number =prompt("Enter a number:");
+            oddOrEven(number);
+        </script>
+    </body>
+    
+</html>
